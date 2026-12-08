@@ -3,8 +3,9 @@
 A browser lock for studying. Pick what you need, set a time, and it holds until the time is up: no early exit.
 
 - **Only these sites** or **only these videos**
-- **No Shorts**, **No Reels**, **No Explore**, **Hide comments**, **No music**, **No gaming videos**
-- **Smart filter**: YouTube shows coding, maths and books, judged by a small model that runs inside the extension
+- **No Shorts**, **No Reels**, **No Explore**, **Hide comments**, **No music**
+- **Smart filter**: YouTube shows only lessons, lectures and explainers, on any subject, judged by a small model that
+  runs inside the extension
 - **Block these sites**, and **always on** settings that work without a lock
 
 No account, no server, no tracking. Settings stay in your browser.
